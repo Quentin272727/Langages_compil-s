@@ -1,0 +1,56 @@
+-partie 1 -
+Q1 : il s'agit du contenu des bibliothèque ( ex include etc ... )
+le hello.i fait 1040 lignes 
+
+Q2 : .file	"hello.c" : nous indique dans quel fichier il va interpréter , et la fonctionnalité de l'assembleur c'est qu'il traduit le code en langage assembleur en code machine, permettant une communication directe avec le matériel informatique
+
+Q3 : quand j'éxécute le fichier hello.i , il me demande avec quelle appli je veux ouvrir mon fichier , et quand je run  ./hello , il vient directement lancer l'exe . 
+Q4 : la commande permettant de compiler le code est : gcc hello.c -o hello.
+
+-partie 2 -
+Q1
+avec wall , on me dit que ma variable x n'est pas utilisé : test_options.c: In function 'main':
+test_options.c:3:9: warning: unused variable 'x' [-Wunused-variable]
+    3 |     int x;
+      |         ^
+
+
+
+
+
+avec -wall -Wextra , on me dit la même chode : test_options.c: In function 'main':
+test_options.c:3:9: warning: unused variable 'x' [-Wunused-variable]
+    3 |     int x;
+      |  
+
+Q2 : pour corriger le code , il faut retirer "int x;".
+
+Q3 : pour vérifier si il le code n'a pas d'erreur en arrière plan car ils signalent souvent des erreurs potentielles
+
+Partie 3 
+Q1 : === Tailles des types C ===
+char : 1 octet(s)
+short : 2 octet(s)
+int : 4 octet(s)
+long : 4 octet(s)
+float : 4 octet(s)
+double : 8 octet(s)
+
+les Tailles peuvent varier en fonction des machines car Elles dépendent de l’architecture (32/64 bits)
+
+
+partie 5 
+
+1. erreurs.c:10:5: error: expected ',' or ';' before 'int'
+   10 |     int y = "hello";
+      |     ^~~
+
+
+2.erreurs.c:13:6: error: implicit declaration of function 'maFonction' [-Wimplicit-function-declaration]
+   13 |      maFonction();
+      |      ^~~~~~~~~~
+
+3.erreurs.c:6:10: warning: unused variable 'x' [-Wunused-variable]
+    6 |      int x = 10
+      |          ^
+
